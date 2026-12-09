@@ -1,7 +1,7 @@
 site_name: Equilibrium · Documentación
 site_description: Sistema de gestión para Centro Residencial Equilibrium — Odoo 19.0
 site_author: Equilibrium
-site_url: https://cositt.github.io/web_documentacion_centrosalud/
+site_url: https://cositt.github.io/documentacion_centro_salud/
 
 docs_dir: docs
 site_dir: site
@@ -79,3 +79,5 @@ nav:
     - "12 · Inventario": 12_cs_residential_stock/guia.md
     - "13 · Trabajo Social": 13_cs_social_work/guia.md
     - "14 · Plano de Residencia": 14_cs_floorplan/guia.md
+    - "15 · Facturación de la estancia": 15_cs_billing/guia.md
+    - "16 · Monedero en contabilidad": 16_cs_wallet_billing/guia.md

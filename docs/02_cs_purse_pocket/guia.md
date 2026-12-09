@@ -5,6 +5,8 @@
 **Perfil:** Administración, dirección, recepción  
 **Menú principal:** `Wallet Pacientes`
 
+> **Ver también:** [Guía 16 — Monedero en contabilidad (recibos, liquidación, cobro cruzado)](../16_cs_wallet_billing/guia.md) · [Guía 15 — Facturación de la estancia](../15_cs_billing/guia.md)
+
 ---
 
 ## ¿Para qué sirve?

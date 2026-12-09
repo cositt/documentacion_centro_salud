@@ -22,6 +22,9 @@ cs_documents ─────── adjuntos a residente
 cs_dni_ocr ───────── OCR en contactos (pre-admisión)
 cs_residential_stock ─ inventario por residencia/habitación
 cs_floorplan ─────── plano interactivo por planta (arrastrar residentes)
+
+cs_billing ───────── suscripción de estancia, reparto entre empresas, SEPA, abonos
+    └─→ cs_wallet_billing ── asientos del monedero, recibos, cobro cruzado, acompañamientos
 ```
 
 ---
@@ -44,6 +47,8 @@ cs_floorplan ─────── plano interactivo por planta (arrastrar resid
 | 12 | `cs_residential_stock` | [Inventario residencial](12_cs_residential_stock/guia.md) | Logística |
 | 13 | `cs_social_work` | [Trabajo Social](13_cs_social_work/guia.md) | Trabajadoras sociales |
 | 14 | `cs_floorplan` | [Plano de Residencia](14_cs_floorplan/guia.md) | Todos / Editor de Layout |
+| 15 | `cs_billing` | [Facturación de la estancia](15_cs_billing/guia.md) | Administración / Dirección |
+| 16 | `cs_wallet_billing` | [Monedero en contabilidad y cobro cruzado](16_cs_wallet_billing/guia.md) | Administración / Dirección |
 
 ---
 
@@ -52,6 +57,6 @@ cs_floorplan ─────── plano interactivo por planta (arrastrar resid
 1. [Guía 1 — Residentes](01_cs_resident/guia.md) — base conceptual
 2. [Guía 11 — DNI OCR](11_cs_dni_ocr/guia.md) — antes de dar de alta pacientes
 3. [Guía 3 — Admisión](03_cs_admission/guia.md) — proceso de ingreso completo
-4. [Guía 2 — Monedero](02_cs_purse_pocket/guia.md) — si gestionas economía del paciente
+4. [Guía 2 — Monedero](02_cs_purse_pocket/guia.md) — si gestionas economía del paciente; después [Guía 15 — Facturación](15_cs_billing/guia.md) y [Guía 16 — Monedero en contabilidad](16_cs_wallet_billing/guia.md)
 5. Guías 4–7 según tu rol clínico
 6. [Guía 9 — PIAI](09_cs_piai/guia.md) — cuando domines las guías 4–7
